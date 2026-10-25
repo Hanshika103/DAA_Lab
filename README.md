@@ -193,96 +193,244 @@ def quick_sort(arr):
 
 ## 8. Directed Graph (DG)
 
-**Question:** Represent a directed, unweighted graph using an adjacency list.
+**Question:** Implement a directed, unweighted graph using a list of nodes and their neighbors.
 
 ```python
-def directed_graph(vertices, edges):
-    graph = {v: [] for v in vertices}
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
 
-    for u, v in edges:
-        graph[u].append(v)
+class Graph:
+    def __init__(self):
+        self.nodes = []
 
-    return graph
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
 
-vertices = [0, 1, 2, 3]
-edges = [(0, 1), (0, 2), (2, 3)]
+    def add_edge(self, node1, node2):
+        node1.neighbors.append(node2)
 
-print(directed_graph(vertices, edges))
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor in node.neighbors:
+                print(neighbor.data, end=" ")
+            print()
+
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+
+graph.add_edge(A, B)
+graph.add_edge(A, C)
+graph.add_edge(B, D)
+graph.add_edge(C, D)
+
+graph.print_graph()
 ```
 
-- **Time:** `O(V + E)`
+**Output:**
+```text
+A -> B C
+B -> D
+C -> D
+D ->
+```
+
+- **Add node:** `O(1)` amortized
+- **Add edge:** `O(1)`
+- **Print graph:** `O(V + E)`
 - **Space:** `O(V + E)`
 
 ---
 
 ## 9. Undirected Graph (UG)
 
-**Question:** Represent an undirected, unweighted graph using an adjacency list.
+**Question:** Implement an undirected, unweighted graph using a list of nodes and their neighbors.
 
 ```python
-def undirected_graph(vertices, edges):
-    graph = {v: [] for v in vertices}
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
 
-    for u, v in edges:
-        graph[u].append(v)
-        graph[v].append(u)
+class Graph:
+    def __init__(self):
+        self.nodes = []
 
-    return graph
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
 
-vertices = [0, 1, 2, 3]
-edges = [(0, 1), (0, 2), (2, 3)]
+    def add_edge(self, node1, node2):
+        node1.neighbors.append(node2)
+        node2.neighbors.append(node1)
 
-print(undirected_graph(vertices, edges))
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor in node.neighbors:
+                print(neighbor.data, end=" ")
+            print()
+
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+E = graph.add_node("E")
+
+graph.add_edge(A, B)
+graph.add_edge(A, C)
+graph.add_edge(B, D)
+graph.add_edge(C, D)
+graph.add_edge(D, E)
+
+graph.print_graph()
 ```
 
-- **Time:** `O(V + E)`
+**Output:**
+```text
+A -> B C
+B -> A D
+C -> A D
+D -> B C E
+E -> D
+```
+
+- **Add node:** `O(1)` amortized
+- **Add edge:** `O(1)`
+- **Print graph:** `O(V + E)`
 - **Space:** `O(V + E)`
 
 ---
 
 ## 10. Directed Weighted Graph (DWG)
 
-**Question:** Represent a directed, weighted graph using an adjacency list.
+**Question:** Implement a directed, weighted graph where each edge stores a destination node and its weight.
 
 ```python
-def directed_weighted_graph(vertices, edges):
-    graph = {v: [] for v in vertices}
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
 
-    for u, v, weight in edges:
-        graph[u].append((v, weight))
+class Graph:
+    def __init__(self):
+        self.nodes = []
 
-    return graph
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
 
-vertices = [0, 1, 2, 3]
-edges = [(0, 1, 5), (0, 2, 3), (2, 3, 7)]
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
 
-print(directed_weighted_graph(vertices, edges))
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor, weight in node.neighbors:
+                print(f"({neighbor.data}, {weight})", end=" ")
+            print()
+
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+
+graph.add_edge(A, B, 5)
+graph.add_edge(A, C, 3)
+graph.add_edge(B, D, 2)
+graph.add_edge(C, D, 7)
+
+graph.print_graph()
 ```
 
-- **Time:** `O(V + E)`
+**Output:**
+```text
+A -> (B, 5) (C, 3)
+B -> (D, 2)
+C -> (D, 7)
+D ->
+```
+
+- **Add node:** `O(1)` amortized
+- **Add edge:** `O(1)`
+- **Print graph:** `O(V + E)`
 - **Space:** `O(V + E)`
 
 ---
 
 ## 11. Undirected Weighted Graph (UWG)
 
-**Question:** Represent an undirected, weighted graph using an adjacency list.
+**Question:** Implement an undirected, weighted graph where each edge stores a destination node and its weight.
 
 ```python
-def undirected_weighted_graph(vertices, edges):
-    graph = {v: [] for v in vertices}
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.neighbors = []
 
-    for u, v, weight in edges:
-        graph[u].append((v, weight))
-        graph[v].append((u, weight))
+class Graph:
+    def __init__(self):
+        self.nodes = []
 
-    return graph
+    def add_node(self, data):
+        node = Node(data)
+        self.nodes.append(node)
+        return node
 
-vertices = [0, 1, 2, 3]
-edges = [(0, 1, 5), (0, 2, 3), (2, 3, 7)]
+    def add_edge(self, node1, node2, weight):
+        node1.neighbors.append((node2, weight))
+        node2.neighbors.append((node1, weight))
 
-print(undirected_weighted_graph(vertices, edges))
+    def print_graph(self):
+        for node in self.nodes:
+            print(node.data, "->", end=" ")
+            for neighbor, weight in node.neighbors:
+                print(f"({neighbor.data}, {weight})", end=" ")
+            print()
+
+graph = Graph()
+
+A = graph.add_node("A")
+B = graph.add_node("B")
+C = graph.add_node("C")
+D = graph.add_node("D")
+E = graph.add_node("E")
+
+graph.add_edge(A, B, 5)
+graph.add_edge(A, C, 3)
+graph.add_edge(B, D, 2)
+graph.add_edge(C, D, 7)
+graph.add_edge(D, E, 4)
+
+graph.print_graph()
 ```
 
-- **Time:** `O(V + E)`
+**Output:**
+```text
+A -> (B, 5) (C, 3)
+B -> (A, 5) (D, 2)
+C -> (A, 3) (D, 7)
+D -> (B, 2) (C, 7) (E, 4)
+E -> (D, 4)
+```
+
+- **Add node:** `O(1)` amortized
+- **Add edge:** `O(1)`
+- **Print graph:** `O(V + E)`
 - **Space:** `O(V + E)`
+
+
