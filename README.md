@@ -2,27 +2,28 @@
 
 ## Index
 
-1. Linear Search
-2. Binary Search
-3. Selection Sort
-4. Insertion Sort
-5. Bubble Sort
-6. Merge Sort
-7. Quick Sort
-8. Directed Graph (DG)
-9. Undirected Graph (UG)
-10. Directed Weighted Graph (DWG)
-11. Undirected Weighted Graph (UWG)
-12. BFS and DFS
-13. Dijkstra Algorithm
-14. Bellman-Ford Algorithm
-15. Prim's Algorithm
-16. Kruskal's Algorithm
-17. Plot Complexity Curves
-18. Measure Execution Time
-19. Measure Memory Usage
-20. Class Method and Static Method
-21. Delete an Object
+1. [Linear Search](#1-linear-search)
+2. [Binary Search](#2-binary-search)
+3. [Selection Sort](#3-selection-sort)
+4. [Insertion Sort](#4-insertion-sort)
+5. [Bubble Sort](#5-bubble-sort)
+6. [Merge Sort](#6-merge-sort)
+7. [Quick Sort](#7-quick-sort)
+8. [Directed Graph (DG)](#8-directed-graph-dg)
+9. [Undirected Graph (UG)](#9-undirected-graph-ug)
+10. [Directed Weighted Graph (DWG)](#10-directed-weighted-graph-dwg)
+11. [Undirected Weighted Graph (UWG)](#11-undirected-weighted-graph-uwg)
+12. [BFS and DFS](#12-bfs-and-dfs)
+13. [Dijkstra Algorithm](#13-dijkstra-algorithm)
+14. [Bellman-Ford Algorithm](#14-bellman-ford-algorithm)
+15. [Prim's Algorithm](#15-prims-algorithm)
+16. [Kruskal's Algorithm](#16-kruskals-algorithm)
+17. [Plot Complexity Curves](#17-plot-complexity-curves)
+18. [Measure Execution Time](#18-measure-execution-time)
+19. [Measure Memory Usage](#19-measure-memory-usage)
+20. [Class Method and Static Method](#20-class-method-and-static-method)
+21. [Delete an Object](#21-delete-an-object)
+
 
 ---
 
