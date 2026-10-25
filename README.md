@@ -36,20 +36,7 @@
 - **Auxiliary space:** `O(1)`.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def linear_search(arr, target):
     for index, value in enumerate(arr):
@@ -73,20 +60,7 @@ if __name__ == "__main__":
 - **Auxiliary space:** `O(1)` for this iterative implementation.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
@@ -115,20 +89,7 @@ if __name__ == "__main__":
 - **Auxiliary space:** `O(1)`; sorts the list in place.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def selection_sort(arr):
     n = len(arr)
@@ -155,20 +116,7 @@ if __name__ == "__main__":
 - **Auxiliary space:** `O(1)`.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def insertion_sort(arr):
     for i in range(1, len(arr)):
@@ -195,20 +143,7 @@ if __name__ == "__main__":
 - **Auxiliary space:** `O(1)`.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def bubble_sort(arr):
     n = len(arr)
@@ -236,20 +171,7 @@ if __name__ == "__main__":
 - **Auxiliary space:** `O(n)` for temporary merged lists and recursion overhead.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def merge_sort(arr):
     if len(arr) <= 1:
@@ -288,20 +210,7 @@ if __name__ == "__main__":
 - **Auxiliary space:** Average `O(log n)` recursion stack; worst `O(n)`.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def quick_sort(arr):
     def partition(low, high):
@@ -337,20 +246,7 @@ if __name__ == "__main__":
 - **Space:** `O(V + E)` for vertices and adjacency lists.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def build_directed_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
@@ -374,20 +270,7 @@ if __name__ == "__main__":
 - **Space:** `O(V + E)`; each undirected edge appears in two adjacency lists.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def build_undirected_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
@@ -412,20 +295,7 @@ if __name__ == "__main__":
 - **Space:** `O(V + E)`.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def build_directed_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
@@ -449,20 +319,7 @@ if __name__ == "__main__":
 - **Space:** `O(V + E)`; each edge is stored twice.
 
 ```python
-from time import perf_counter
-import tracemalloc
 
-def measure(func, *args, **kwargs):
-    tracemalloc.start()
-    start = perf_counter()
-    result = func(*args, **kwargs)
-    elapsed = perf_counter() - start
-    _, peak = tracemalloc.get_traced_memory()
-    tracemalloc.stop()
-    print("Result:", result)
-    print(f"Elapsed time: {elapsed:.8f} seconds")
-    print(f"Peak traced allocation: {peak} bytes")
-    return result
 
 def build_undirected_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
