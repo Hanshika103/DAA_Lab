@@ -56,10 +56,11 @@ INDEX
 
 <div style="page-break-after: always;"></div>
 
-<a id="program-1-linear-search"></a>
+<div style="page-break-after: always;"></div>
+
 Program 1: Linear Search
 Aim
-To write a Python program to search for an element in a list using Linear Search.
+To write a Python program to find the position of a target element using Linear Search.
 Program
 def linear_search(arr, target):
     for index, value in enumerate(arr):
@@ -71,51 +72,68 @@ if __name__ == "__main__":
     data = [12, 7, 25, 3, 18]
     target = 3
     result = linear_search(data, target)
-    print("Element found at index:", result if result != -1 else "Not found")
+    print("Array:", data)
+    print("Target:", target)
+    if result != -1:
+        print("Element found at index:", result)
+    else:
+        print("Element not found")
 Sample Output
+Array: [12, 7, 25, 3, 18]
+Target: 3
 Element found at index: 3
-Complexity
-- Best time: O(1)
-- Average/Worst time: O(n)
-- Auxiliary space: O(1)
+Time and Space Complexity
+- Best Time: O(1)
+- Average/Worst Time: O(n)
+- Auxiliary Space: O(1)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-2-binary-search"></a>
 Program 2: Binary Search
 Aim
 To write a Python program to search for an element in a sorted list using Binary Search.
 Program
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
+
     while left <= right:
         mid = left + (right - left) // 2
+
         if arr[mid] == target:
             return mid
-        if arr[mid] < target:
+        elif arr[mid] < target:
             left = mid + 1
         else:
             right = mid - 1
+
     return -1
 
 if __name__ == "__main__":
     data = [3, 7, 12, 18, 25, 31]
     target = 18
     result = binary_search(data, target)
-    print("Element found at index:", result if result != -1 else "Not found")
+    print("Sorted array:", data)
+    print("Target:", target)
+    if result != -1:
+        print("Element found at index:", result)
+    else:
+        print("Element not found")
 Sample Output
+Sorted array: [3, 7, 12, 18, 25, 31]
+Target: 18
 Element found at index: 3
-Complexity
-- Best time: O(1)
-- Average/Worst time: O(log n)
-- Auxiliary space: O(1)
+Time and Space Complexity
+- Best Time: O(1)
+- Average/Worst Time: O(log n)
+- Auxiliary Space: O(1)
+Note: Binary Search requires the input list to be sorted.
+
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-3-selection-sort"></a>
 Program 3: Selection Sort
 Aim
-To sort a list of elements in ascending order using Selection Sort.
+To write a Python program to sort a list using Selection Sort.
 Program
 def selection_sort(arr):
     n = len(arr)
@@ -129,75 +147,84 @@ def selection_sort(arr):
 
 if __name__ == "__main__":
     data = [64, 25, 12, 22, 11]
-    print("Sorted list:", selection_sort(data))
+    print("Original array:", data)
+    print("Sorted array:", selection_sort(data.copy()))
 Sample Output
-Sorted list: [11, 12, 22, 25, 64]
-Complexity
-- Best/Average/Worst time: O(n²)
-- Auxiliary space: O(1)
+Original array: [64, 25, 12, 22, 11]
+Sorted array: [11, 12, 22, 25, 64]
+Time and Space Complexity
+- Best/Average/Worst Time: O(n²)
+- Auxiliary Space: O(1)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-4-insertion-sort"></a>
 Program 4: Insertion Sort
 Aim
-To sort a list of elements in ascending order using Insertion Sort.
+To write a Python program to sort a list using Insertion Sort.
 Program
 def insertion_sort(arr):
     for i in range(1, len(arr)):
         key = arr[i]
         j = i - 1
+
         while j >= 0 and arr[j] > key:
             arr[j + 1] = arr[j]
             j -= 1
+
         arr[j + 1] = key
+
     return arr
 
 if __name__ == "__main__":
     data = [5, 2, 4, 6, 1, 3]
-    print("Sorted list:", insertion_sort(data))
+    print("Original array:", data)
+    print("Sorted array:", insertion_sort(data.copy()))
 Sample Output
-Sorted list: [1, 2, 3, 4, 5, 6]
-Complexity
-- Best time: O(n)
-- Average/Worst time: O(n²)
-- Auxiliary space: O(1)
+Original array: [5, 2, 4, 6, 1, 3]
+Sorted array: [1, 2, 3, 4, 5, 6]
+Time and Space Complexity
+- Best Time: O(n)
+- Average/Worst Time: O(n²)
+- Auxiliary Space: O(1)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-5-bubble-sort"></a>
 Program 5: Bubble Sort
 Aim
-To sort a list in ascending order by repeatedly comparing and swapping adjacent elements.
+To write a Python program to sort a list using Bubble Sort.
 Program
 def bubble_sort(arr):
     n = len(arr)
     for i in range(n):
         swapped = False
+
         for j in range(0, n - i - 1):
             if arr[j] > arr[j + 1]:
                 arr[j], arr[j + 1] = arr[j + 1], arr[j]
                 swapped = True
+
         if not swapped:
             break
+
     return arr
 
 if __name__ == "__main__":
     data = [5, 1, 4, 2, 8]
-    print("Sorted list:", bubble_sort(data))
+    print("Original array:", data)
+    print("Sorted array:", bubble_sort(data.copy()))
 Sample Output
-Sorted list: [1, 2, 4, 5, 8]
-Complexity
-- Best time: O(n) with early stopping
-- Average/Worst time: O(n²)
-- Auxiliary space: O(1)
+Original array: [5, 1, 4, 2, 8]
+Sorted array: [1, 2, 4, 5, 8]
+Time and Space Complexity
+- Best Time: O(n) with early stopping
+- Average/Worst Time: O(n²)
+- Auxiliary Space: O(1)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-6-merge-sort"></a>
 Program 6: Merge Sort
 Aim
-To sort a list using the divide-and-conquer Merge Sort algorithm.
+To write a Python program to sort a list using the Merge Sort algorithm.
 Program
 def merge_sort(arr):
     if len(arr) <= 1:
@@ -209,6 +236,7 @@ def merge_sort(arr):
 
     merged = []
     i = j = 0
+
     while i < len(left) and j < len(right):
         if left[i] <= right[j]:
             merged.append(left[i])
@@ -223,28 +251,31 @@ def merge_sort(arr):
 
 if __name__ == "__main__":
     data = [38, 27, 43, 3, 9, 82, 10]
-    print("Sorted list:", merge_sort(data))
+    print("Original array:", data)
+    print("Sorted array:", merge_sort(data))
 Sample Output
-Sorted list: [3, 9, 10, 27, 38, 43, 82]
-Complexity
-- Best/Average/Worst time: O(n log n)
-- Auxiliary space: O(n)
+Original array: [38, 27, 43, 3, 9, 82, 10]
+Sorted array: [3, 9, 10, 27, 38, 43, 82]
+Time and Space Complexity
+- Best/Average/Worst Time: O(n log n)
+- Auxiliary Space: O(n)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-7-quick-sort"></a>
 Program 7: Quick Sort
 Aim
-To sort a list using the Quick Sort divide-and-conquer algorithm.
+To write a Python program to sort a list using the Quick Sort algorithm.
 Program
 def quick_sort(arr):
     def partition(low, high):
         pivot = arr[high]
         i = low - 1
+
         for j in range(low, high):
             if arr[j] <= pivot:
                 i += 1
                 arr[i], arr[j] = arr[j], arr[i]
+
         arr[i + 1], arr[high] = arr[high], arr[i + 1]
         return i + 1
 
@@ -259,114 +290,151 @@ def quick_sort(arr):
 
 if __name__ == "__main__":
     data = [10, 7, 8, 9, 1, 5]
-    print("Sorted list:", quick_sort(data))
+    print("Original array:", data)
+    print("Sorted array:", quick_sort(data.copy()))
 Sample Output
-Sorted list: [1, 5, 7, 8, 9, 10]
-Complexity
-- Best/Average time: O(n log n)
-- Worst time: O(n²)
-- Auxiliary space: average O(log n), worst O(n) recursion stack
+Original array: [10, 7, 8, 9, 1, 5]
+Sorted array: [1, 5, 7, 8, 9, 10]
+Time and Space Complexity
+- Best/Average Time: O(n log n)
+- Worst Time: O(n²)
+- Auxiliary Space: Average O(log n), worst O(n) recursion stack
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-8-directed-graph-dg"></a>
 Program 8: Directed Graph (DG)
 Aim
-To represent a directed graph using an adjacency list.
+To write a Python program to represent a directed graph using an adjacency list.
 Program
 def build_directed_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
+
     for u, v in edges:
         graph[u].append(v)
+
     return graph
 
 if __name__ == "__main__":
     vertices = [0, 1, 2, 3]
     edges = [(0, 1), (0, 2), (2, 3)]
-    print("Adjacency list:", build_directed_graph(vertices, edges))
+    graph = build_directed_graph(vertices, edges)
+
+    print("Directed Graph (Adjacency List):")
+    for vertex in graph:
+        print(f"{vertex} -> {graph[vertex]}")
 Sample Output
-Adjacency list: {0: [1, 2], 1: [], 2: [3], 3: []}
-Complexity
-- Build time: O(V + E)
+Directed Graph (Adjacency List):
+0 -> [1, 2]
+1 -> []
+2 -> [3]
+3 -> []
+Time and Space Complexity
+- Build Time: O(V + E)
 - Space: O(V + E)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-9-undirected-graph-ug"></a>
 Program 9: Undirected Graph (UG)
 Aim
-To represent an undirected graph using an adjacency list.
+To write a Python program to represent an undirected graph using an adjacency list.
 Program
 def build_undirected_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
+
     for u, v in edges:
         graph[u].append(v)
         graph[v].append(u)
+
     return graph
 
 if __name__ == "__main__":
     vertices = [0, 1, 2, 3]
     edges = [(0, 1), (0, 2), (2, 3)]
-    print("Adjacency list:", build_undirected_graph(vertices, edges))
+    graph = build_undirected_graph(vertices, edges)
+
+    print("Undirected Graph (Adjacency List):")
+    for vertex in graph:
+        print(f"{vertex} -> {graph[vertex]}")
 Sample Output
-Adjacency list: {0: [1, 2], 1: [0], 2: [0, 3], 3: [2]}
-Complexity
-- Build time: O(V + E)
+Undirected Graph (Adjacency List):
+0 -> [1, 2]
+1 -> [0]
+2 -> [0, 3]
+3 -> [2]
+Time and Space Complexity
+- Build Time: O(V + E)
 - Space: O(V + E)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-10-directed-weighted-graph-dwg"></a>
 Program 10: Directed Weighted Graph (DWG)
 Aim
-To represent a directed weighted graph using an adjacency list.
+To write a Python program to represent a directed weighted graph using an adjacency list.
 Program
 def build_directed_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
+
     for u, v, weight in edges:
         graph[u].append((v, weight))
+
     return graph
 
 if __name__ == "__main__":
     vertices = ["A", "B", "C", "D"]
     edges = [("A", "B", 5), ("A", "C", 2), ("C", "D", 7)]
-    print("Adjacency list:", build_directed_weighted_graph(vertices, edges))
+    graph = build_directed_weighted_graph(vertices, edges)
+
+    print("Directed Weighted Graph (Adjacency List):")
+    for vertex in graph:
+        print(f"{vertex} -> {graph[vertex]}")
 Sample Output
-Adjacency list: {'A': [('B', 5), ('C', 2)], 'B': [], 'C': [('D', 7)], 'D': []}
-Complexity
-- Build time: O(V + E)
+Directed Weighted Graph (Adjacency List):
+A -> [('B', 5), ('C', 2)]
+B -> []
+C -> [('D', 7)]
+D -> []
+Time and Space Complexity
+- Build Time: O(V + E)
 - Space: O(V + E)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-11-undirected-weighted-graph-uwg"></a>
 Program 11: Undirected Weighted Graph (UWG)
 Aim
-To represent an undirected weighted graph using an adjacency list.
+To write a Python program to represent an undirected weighted graph using an adjacency list.
 Program
 def build_undirected_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
+
     for u, v, weight in edges:
         graph[u].append((v, weight))
         graph[v].append((u, weight))
+
     return graph
 
 if __name__ == "__main__":
     vertices = ["A", "B", "C", "D"]
     edges = [("A", "B", 5), ("A", "C", 2), ("C", "D", 7)]
-    print("Adjacency list:", build_undirected_weighted_graph(vertices, edges))
+    graph = build_undirected_weighted_graph(vertices, edges)
+
+    print("Undirected Weighted Graph (Adjacency List):")
+    for vertex in graph:
+        print(f"{vertex} -> {graph[vertex]}")
 Sample Output
-Adjacency list: {'A': [('B', 5), ('C', 2)], 'B': [('A', 5)], 'C': [('A', 2), ('D', 7)], 'D': [('C', 7)]}
-Complexity
-- Build time: O(V + E)
+Undirected Weighted Graph (Adjacency List):
+A -> [('B', 5), ('C', 2)]
+B -> [('A', 5)]
+C -> [('A', 2), ('D', 7)]
+D -> [('C', 7)]
+Time and Space Complexity
+- Build Time: O(V + E)
 - Space: O(V + E)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-12-bfs-and-dfs"></a>
-Program 12: Breadth-First Search (BFS) and Depth-First Search (DFS)
+Program 12: BFS and DFS
 Aim
-To traverse an undirected graph using BFS and DFS.
+To write a Python program to traverse an undirected graph using Breadth-First Search (BFS) and Depth-First Search (DFS).
 Program
 from collections import deque
 
@@ -391,57 +459,60 @@ class Graph:
     def BFS(self, start):
         visited = {start}
         queue = deque([start])
-        order = []
+
         while queue:
             node = queue.popleft()
-            order.append(node.data)
+            print(node.data, end=" ")
+
             for neighbor in node.neighbors:
                 if neighbor not in visited:
                     visited.add(neighbor)
                     queue.append(neighbor)
-        print(*order)
 
     def DFS(self, start, visited=None):
         if visited is None:
             visited = set()
+
         visited.add(start)
         print(start.data, end=" ")
+
         for neighbor in start.neighbors:
             if neighbor not in visited:
                 self.DFS(neighbor, visited)
 
-graph = Graph()
-A = graph.add_node("A")
-B = graph.add_node("B")
-C = graph.add_node("C")
-D = graph.add_node("D")
-E = graph.add_node("E")
-graph.add_edge(A, B)
-graph.add_edge(A, C)
-graph.add_edge(B, D)
-graph.add_edge(C, D)
-graph.add_edge(D, E)
+if __name__ == "__main__":
+    graph = Graph()
+    A = graph.add_node("A")
+    B = graph.add_node("B")
+    C = graph.add_node("C")
+    D = graph.add_node("D")
+    E = graph.add_node("E")
 
-print("BFS:")
-graph.BFS(A)
-print("DFS:")
-graph.DFS(A)
-print()
+    graph.add_edge(A, B)
+    graph.add_edge(A, C)
+    graph.add_edge(B, D)
+    graph.add_edge(C, D)
+    graph.add_edge(D, E)
+
+    print("BFS Traversal:")
+    graph.BFS(A)
+    print("\nDFS Traversal:")
+    graph.DFS(A)
+    print()
 Sample Output
-BFS:
+BFS Traversal:
 A B C D E
-DFS:
+DFS Traversal:
 A B D C E
-Complexity
-- Time: O(V + E) for both traversals
-- Auxiliary space: O(V)
+Time and Space Complexity
+- Time for BFS and DFS: O(V + E)
+- Auxiliary Space: O(V)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-13-dijkstra-algorithm"></a>
 Program 13: Dijkstra Algorithm
 Aim
-To find the shortest distances from a source vertex in a graph with non-negative edge weights.
+To write a Python program to find shortest distances from a source vertex in a directed graph with non-negative edge weights using Dijkstra's algorithm.
 Program
 class Node:
     def __init__(self, data):
@@ -468,47 +539,58 @@ class Graph:
         while len(visited) < len(self.nodes):
             current = None
             min_distance = float("inf")
+
             for node in self.nodes:
                 if node not in visited and distance[node] < min_distance:
                     min_distance = distance[node]
                     current = node
+
             if current is None:
                 break
+
             visited.add(current)
+
             for neighbor, weight in current.neighbors:
                 new_distance = distance[current] + weight
                 if new_distance < distance[neighbor]:
                     distance[neighbor] = new_distance
+
         return distance
 
-g = Graph()
-A = g.add_node("A")
-B = g.add_node("B")
-C = g.add_node("C")
-D = g.add_node("D")
-g.add_edge(A, B, 4)
-g.add_edge(A, C, 1)
-g.add_edge(C, B, 2)
-g.add_edge(B, D, 1)
-g.add_edge(C, D, 5)
+if __name__ == "__main__":
+    graph = Graph()
+    A = graph.add_node("A")
+    B = graph.add_node("B")
+    C = graph.add_node("C")
+    D = graph.add_node("D")
 
-for node, dist in g.dijkstra(A).items():
-    print(node.data, dist)
+    graph.add_edge(A, B, 4)
+    graph.add_edge(A, C, 1)
+    graph.add_edge(C, B, 2)
+    graph.add_edge(B, D, 1)
+    graph.add_edge(C, D, 5)
+
+    distances = graph.dijkstra(A)
+    print("Shortest distances from A:")
+    for node, distance in distances.items():
+        print(f"{node.data}: {distance if distance != float('inf') else 'Infinity'}")
 Sample Output
-A 0
-B 3
-C 1
-D 4
-Complexity
+Shortest distances from A:
+A: 0
+B: 3
+C: 1
+D: 4
+Time and Space Complexity
 - Time: O(V² + E) for this implementation
-- Auxiliary space: O(V)
+- Auxiliary Space: O(V)
+Note: Dijkstra's algorithm does not support negative edge weights.
+
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-14-bellman-ford-algorithm"></a>
 Program 14: Bellman-Ford Algorithm
 Aim
-To find shortest distances when edges may have negative weights and detect reachable negative-weight cycles.
+To write a Python program to find shortest distances from a source vertex when negative edge weights may exist and to detect reachable negative-weight cycles.
 Program
 class Node:
     def __init__(self, data):
@@ -533,6 +615,7 @@ class Graph:
 
         for _ in range(len(self.nodes) - 1):
             changed = False
+
             for node in self.nodes:
                 for neighbor, weight in node.neighbors:
                     if distance[node] != float("inf"):
@@ -540,6 +623,7 @@ class Graph:
                         if candidate < distance[neighbor]:
                             distance[neighbor] = candidate
                             changed = True
+
             if not changed:
                 break
 
@@ -549,37 +633,41 @@ class Graph:
                         and distance[node] + weight < distance[neighbor]):
                     print("Negative weight cycle detected!")
                     return None
+
         return distance
 
-g = Graph()
-A = g.add_node("A")
-B = g.add_node("B")
-C = g.add_node("C")
-D = g.add_node("D")
-g.add_edge(A, B, 4)
-g.add_edge(A, C, 5)
-g.add_edge(B, C, -2)
-g.add_edge(C, D, 3)
+if __name__ == "__main__":
+    graph = Graph()
+    A = graph.add_node("A")
+    B = graph.add_node("B")
+    C = graph.add_node("C")
+    D = graph.add_node("D")
 
-result = g.bellman_ford(A)
-if result is not None:
-    for node, dist in result.items():
-        print(node.data, dist)
+    graph.add_edge(A, B, 4)
+    graph.add_edge(A, C, 5)
+    graph.add_edge(B, C, -2)
+    graph.add_edge(C, D, 3)
+
+    distances = graph.bellman_ford(A)
+    if distances is not None:
+        print("Shortest distances from A:")
+        for node, distance in distances.items():
+            print(f"{node.data}: {distance if distance != float('inf') else 'Infinity'}")
 Sample Output
-A 0
-B 4
-C 2
-D 5
-Complexity
+Shortest distances from A:
+A: 0
+B: 4
+C: 2
+D: 5
+Time and Space Complexity
 - Time: O(VE)
-- Auxiliary space: O(V)
+- Auxiliary Space: O(V)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-15-prims-algorithm"></a>
 Program 15: Prim's Algorithm
 Aim
-To find a Minimum Spanning Tree (MST) of a connected, undirected, weighted graph using Prim's algorithm.
+To write a Python program to find a Minimum Spanning Tree (MST) of a connected, undirected, weighted graph using Prim's algorithm.
 Program
 class Node:
     def __init__(self, data):
@@ -603,56 +691,64 @@ class Graph:
         visited = {source}
         mst = []
         total_cost = 0
+
         while len(visited) < len(self.nodes):
             selected_edge = None
             min_weight = float("inf")
+
             for node in visited:
                 for neighbor, weight in node.neighbors:
                     if neighbor not in visited and weight < min_weight:
                         min_weight = weight
                         selected_edge = (node, neighbor, weight)
+
             if selected_edge is None:
                 break
+
             node1, node2, weight = selected_edge
             mst.append((node1, node2, weight))
             total_cost += weight
             visited.add(node2)
+
         return mst, total_cost
 
-g = Graph()
-A = g.add_node("A")
-B = g.add_node("B")
-C = g.add_node("C")
-D = g.add_node("D")
-E = g.add_node("E")
-g.add_edge(A, B, 2)
-g.add_edge(A, C, 3)
-g.add_edge(B, C, 1)
-g.add_edge(B, D, 4)
-g.add_edge(C, D, 5)
-g.add_edge(C, E, 6)
-g.add_edge(D, E, 2)
+if __name__ == "__main__":
+    graph = Graph()
+    A = graph.add_node("A")
+    B = graph.add_node("B")
+    C = graph.add_node("C")
+    D = graph.add_node("D")
+    E = graph.add_node("E")
 
-mst, cost = g.prim(A)
-for u, v, weight in mst:
-    print(u.data, "--", weight, "--", v.data)
-print("Total Cost =", cost)
+    graph.add_edge(A, B, 2)
+    graph.add_edge(A, C, 3)
+    graph.add_edge(B, C, 1)
+    graph.add_edge(B, D, 4)
+    graph.add_edge(C, D, 5)
+    graph.add_edge(C, E, 6)
+    graph.add_edge(D, E, 2)
+
+    mst, total_cost = graph.prim(A)
+    print("Edges in the Minimum Spanning Tree:")
+    for u, v, weight in mst:
+        print(f"{u.data} -- {weight} -- {v.data}")
+    print("Total Cost =", total_cost)
 Sample Output
+Edges in the Minimum Spanning Tree:
 A -- 2 -- B
 B -- 1 -- C
 B -- 4 -- D
 D -- 2 -- E
 Total Cost = 9
-Complexity
+Time and Space Complexity
 - Time: O(V² + E) for this implementation
-- Auxiliary space: O(V)
+- Auxiliary Space: O(V)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-16-kruskals-algorithm"></a>
 Program 16: Kruskal's Algorithm
 Aim
-To find a Minimum Spanning Tree by selecting edges in increasing order of weight while avoiding cycles.
+To write a Python program to find a Minimum Spanning Tree using Kruskal's algorithm and Disjoint Set Union (DSU).
 Program
 class Node:
     def __init__(self, data):
@@ -675,12 +771,13 @@ class Graph:
     def kruskal(self):
         index = {node: i for i, node in enumerate(self.nodes)}
         edges = []
+
         for node in self.nodes:
             for neighbor, weight in node.neighbors:
                 if index[node] < index[neighbor]:
                     edges.append((weight, node, neighbor))
-        edges.sort()
 
+        edges.sort()
         parent = {node: node for node in self.nodes}
         rank = {node: 0 for node in self.nodes}
 
@@ -690,9 +787,12 @@ class Graph:
             return parent[node]
 
         def union(a, b):
-            root_a, root_b = find(a), find(b)
+            root_a = find(a)
+            root_b = find(b)
+
             if root_a == root_b:
                 return False
+
             if rank[root_a] < rank[root_b]:
                 parent[root_a] = root_b
             elif rank[root_a] > rank[root_b]:
@@ -700,52 +800,59 @@ class Graph:
             else:
                 parent[root_b] = root_a
                 rank[root_a] += 1
+
             return True
 
         mst = []
         total_cost = 0
+
         for weight, u, v in edges:
             if union(u, v):
                 mst.append((u, v, weight))
                 total_cost += weight
+
             if len(mst) == len(self.nodes) - 1:
                 break
+
         return mst, total_cost
 
-g = Graph()
-A = g.add_node("A")
-B = g.add_node("B")
-C = g.add_node("C")
-D = g.add_node("D")
-E = g.add_node("E")
-g.add_edge(A, B, 2)
-g.add_edge(A, C, 3)
-g.add_edge(B, C, 1)
-g.add_edge(B, D, 4)
-g.add_edge(C, D, 5)
-g.add_edge(C, E, 6)
-g.add_edge(D, E, 2)
+if __name__ == "__main__":
+    graph = Graph()
+    A = graph.add_node("A")
+    B = graph.add_node("B")
+    C = graph.add_node("C")
+    D = graph.add_node("D")
+    E = graph.add_node("E")
 
-mst, cost = g.kruskal()
-for u, v, weight in mst:
-    print(u.data, "--", weight, "--", v.data)
-print("Total Cost =", cost)
+    graph.add_edge(A, B, 2)
+    graph.add_edge(A, C, 3)
+    graph.add_edge(B, C, 1)
+    graph.add_edge(B, D, 4)
+    graph.add_edge(C, D, 5)
+    graph.add_edge(C, E, 6)
+    graph.add_edge(D, E, 2)
+
+    mst, total_cost = graph.kruskal()
+    print("Edges in the Minimum Spanning Tree:")
+    for u, v, weight in mst:
+        print(f"{u.data} -- {weight} -- {v.data}")
+    print("Total Cost =", total_cost)
 Sample Output
+Edges in the Minimum Spanning Tree:
 B -- 1 -- C
 A -- 2 -- B
 D -- 2 -- E
 B -- 4 -- D
 Total Cost = 9
-Complexity
+Time and Space Complexity
 - Time: O(E log E)
 - Space: O(V + E)
 Back to Index
 <div style="page-break-after: always;"></div>
 
-<a id="program-17-plot-complexity-curves"></a>
 Program 17: Plot Complexity Curves
 Aim
-To plot and compare the growth rates of log(n), n, n log(n), and n² using Matplotlib.
+To write a Python program to plot the growth of log(n), n, n log(n), and n² using Matplotlib.
 Program
 import matplotlib.pyplot as plt
 import math
@@ -760,15 +867,17 @@ plt.plot(x, y1, marker="o", label="log(n)")
 plt.plot(x, y2, marker="o", label="n")
 plt.plot(x, y3, marker="o", label="n log(n)")
 plt.plot(x, y4, marker="o", label="n²")
+
 plt.title("Time Complexity Comparison")
 plt.xlabel("Input size (n)")
 plt.ylabel("Operations (illustrative)")
 plt.grid(True)
 plt.legend()
+plt.tight_layout()
 plt.show()
 Sample Output
-A line graph displaying the four growth curves: log(n), n, n log(n), and n².
-Complexity
-- Time: O(n) to generate the value lists
+A line graph appears with four curves labelled log(n), n, n log(n), and n². The log(n) curve grows most slowly, while n² grows most rapidly among the plotted curves.
+Time and Space Complexity
+- Time: O(n) to generate the value lists for n input points
 - Space: O(n)
 Back to Index
