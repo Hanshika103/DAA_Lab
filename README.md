@@ -1,43 +1,69 @@
-# DAA_Lab
+<div align="center">
 
-## Index
+MODY UNIVERSITY OF SCIENCE AND TECHNOLOGY
+School of Engineering and Technology
 
-1. [Linear Search](#1-linear-search)
-2. [Binary Search](#2-binary-search)
-3. [Selection Sort](#3-selection-sort)
-4. [Insertion Sort](#4-insertion-sort)
-5. [Bubble Sort](#5-bubble-sort)
-6. [Merge Sort](#6-merge-sort)
-7. [Quick Sort](#7-quick-sort)
-8. [Directed Graph (DG)](#8-directed-graph-dg)
-9. [Undirected Graph (UG)](#9-undirected-graph-ug)
-10. [Directed Weighted Graph (DWG)](#10-directed-weighted-graph-dwg)
-11. [Undirected Weighted Graph (UWG)](#11-undirected-weighted-graph-uwg)
-12. [BFS and DFS](#12-bfs-and-dfs)
-13. [Dijkstra Algorithm](#13-dijkstra-algorithm)
-14. [Bellman-Ford Algorithm](#14-bellman-ford-algorithm)
-15. [Prim's Algorithm](#15-prims-algorithm)
-16. [Kruskal's Algorithm](#16-kruskals-algorithm)
-17. [Plot Complexity Curves](#17-plot-complexity-curves)
-18. [Measure Execution Time](#18-measure-execution-time)
-19. [Measure Memory Usage](#19-measure-memory-usage)
-20. [Class Method and Static Method](#20-class-method-and-static-method)
-21. [Delete an Object](#21-delete-an-object)
+<img width="154" height="157" alt="Mody_University_logo" src="https://github.com/user-attachments/assets/11e32514-7869-4f2d-afc9-b45171b58488" />
 
 
----
-
-## 1. Linear Search
-
-**Idea:** Check each element from left to right until the target is found.
-
-- **Best time:** `O(1)` — target is the first element.
-- **Average/Worst time:** `O(n)`.
-- **Auxiliary space:** `O(1)`.
-
-```python
 
 
+DESIGN AND ANALYSIS OF ALGORITHMS LAB
+LAB RECORD
+
+
+
+Student Name: Hanshika Mukati
+
+Enrollment Number: 240041
+
+Faculty Name: Dr. Prevesh Kumar Bishnoi
+
+
+
+Mody University of Science and Technology
+
+School of Engineering and Technology
+
+Lakshmangarh, Rajasthan
+</div>
+
+<div style="page-break-after: always;"></div>
+
+<a id="index"></a>
+INDEX
+<table style="width:100%; border-collapse:collapse;">
+  <tr><th style="width:10%;">S. No.</th><th style="width:65%;">Program</th><th style="width:25%;">Link</th></tr>
+  <tr><td>1</td><td>Linear Search</td><td><a href="#program-1-linear-search">Program 1</a></td></tr>
+  <tr><td>2</td><td>Binary Search</td><td><a href="#program-2-binary-search">Program 2</a></td></tr>
+  <tr><td>3</td><td>Selection Sort</td><td><a href="#program-3-selection-sort">Program 3</a></td></tr>
+  <tr><td>4</td><td>Insertion Sort</td><td><a href="#program-4-insertion-sort">Program 4</a></td></tr>
+  <tr><td>5</td><td>Bubble Sort</td><td><a href="#program-5-bubble-sort">Program 5</a></td></tr>
+  <tr><td>6</td><td>Merge Sort</td><td><a href="#program-6-merge-sort">Program 6</a></td></tr>
+  <tr><td>7</td><td>Quick Sort</td><td><a href="#program-7-quick-sort">Program 7</a></td></tr>
+  <tr><td>8</td><td>Directed Graph (DG)</td><td><a href="#program-8-directed-graph-dg">Program 8</a></td></tr>
+  <tr><td>9</td><td>Undirected Graph (UG)</td><td><a href="#program-9-undirected-graph-ug">Program 9</a></td></tr>
+  <tr><td>10</td><td>Directed Weighted Graph (DWG)</td><td><a href="#program-10-directed-weighted-graph-dwg">Program 10</a></td></tr>
+  <tr><td>11</td><td>Undirected Weighted Graph (UWG)</td><td><a href="#program-11-undirected-weighted-graph-uwg">Program 11</a></td></tr>
+  <tr><td>12</td><td>BFS and DFS</td><td><a href="#program-12-bfs-and-dfs">Program 12</a></td></tr>
+  <tr><td>13</td><td>Dijkstra Algorithm</td><td><a href="#program-13-dijkstra-algorithm">Program 13</a></td></tr>
+  <tr><td>14</td><td>Bellman-Ford Algorithm</td><td><a href="#program-14-bellman-ford-algorithm">Program 14</a></td></tr>
+  <tr><td>15</td><td>Prim's Algorithm</td><td><a href="#program-15-prims-algorithm">Program 15</a></td></tr>
+  <tr><td>16</td><td>Kruskal's Algorithm</td><td><a href="#program-16-kruskals-algorithm">Program 16</a></td></tr>
+  <tr><td>17</td><td>Plot Complexity Curves</td><td><a href="#program-17-plot-complexity-curves">Program 17</a></td></tr>
+  <tr><td>18</td><td>Measure Execution Time</td><td><a href="#program-18-measure-execution-time">Program 18</a></td></tr>
+  <tr><td>19</td><td>Measure Memory Usage</td><td><a href="#program-19-measure-memory-usage">Program 19</a></td></tr>
+  <tr><td>20</td><td>Class Method and Static Method</td><td><a href="#program-20-class-method-and-static-method">Program 20</a></td></tr>
+  <tr><td>21</td><td>Delete an Object</td><td><a href="#program-21-delete-an-object">Program 21</a></td></tr>
+</table>
+
+<div style="page-break-after: always;"></div>
+
+<a id="program-1-linear-search"></a>
+Program 1: Linear Search
+Aim
+To write a Python program to search for an element in a list using Linear Search.
+Program
 def linear_search(arr, target):
     for index, value in enumerate(arr):
         if value == target:
@@ -46,22 +72,23 @@ def linear_search(arr, target):
 
 if __name__ == "__main__":
     data = [12, 7, 25, 3, 18]
-    measure(linear_search, data, 3)
-```
+    target = 3
+    result = linear_search(data, target)
+    print("Element found at index:", result if result != -1 else "Not found")
+Sample Output
+Element found at index: 3
+Complexity
+- Best time: O(1)
+- Average/Worst time: O(n)
+- Auxiliary space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 2. Binary Search
-
-**Idea:** Repeatedly halve the search range. The input must already be sorted.
-
-- **Best time:** `O(1)`.
-- **Average/Worst time:** `O(log n)`.
-- **Auxiliary space:** `O(1)` for this iterative implementation.
-
-```python
-
-
+<a id="program-2-binary-search"></a>
+Program 2: Binary Search
+Aim
+To write a Python program to search for an element in a sorted list using Binary Search.
+Program
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
     while left <= right:
@@ -76,21 +103,23 @@ def binary_search(arr, target):
 
 if __name__ == "__main__":
     data = [3, 7, 12, 18, 25, 31]
-    measure(binary_search, data, 18)
-```
+    target = 18
+    result = binary_search(data, target)
+    print("Element found at index:", result if result != -1 else "Not found")
+Sample Output
+Element found at index: 3
+Complexity
+- Best time: O(1)
+- Average/Worst time: O(log n)
+- Auxiliary space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 3. Selection Sort
-
-**Idea:** Find the smallest remaining element and place it at the current position.
-
-- **Best/Average/Worst time:** `O(n²)`.
-- **Auxiliary space:** `O(1)`; sorts the list in place.
-
-```python
-
-
+<a id="program-3-selection-sort"></a>
+Program 3: Selection Sort
+Aim
+To sort a list of elements in ascending order using Selection Sort.
+Program
 def selection_sort(arr):
     n = len(arr)
     for i in range(n - 1):
@@ -102,22 +131,21 @@ def selection_sort(arr):
     return arr
 
 if __name__ == "__main__":
-    measure(selection_sort, [64, 25, 12, 22, 11])
-```
+    data = [64, 25, 12, 22, 11]
+    print("Sorted list:", selection_sort(data))
+Sample Output
+Sorted list: [11, 12, 22, 25, 64]
+Complexity
+- Best/Average/Worst time: O(n²)
+- Auxiliary space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 4. Insertion Sort
-
-**Idea:** Grow a sorted prefix by inserting each new value into its correct place.
-
-- **Best time:** `O(n)` when already sorted.
-- **Average/Worst time:** `O(n²)`.
-- **Auxiliary space:** `O(1)`.
-
-```python
-
-
+<a id="program-4-insertion-sort"></a>
+Program 4: Insertion Sort
+Aim
+To sort a list of elements in ascending order using Insertion Sort.
+Program
 def insertion_sort(arr):
     for i in range(1, len(arr)):
         key = arr[i]
@@ -129,22 +157,22 @@ def insertion_sort(arr):
     return arr
 
 if __name__ == "__main__":
-    measure(insertion_sort, [5, 2, 4, 6, 1, 3])
-```
+    data = [5, 2, 4, 6, 1, 3]
+    print("Sorted list:", insertion_sort(data))
+Sample Output
+Sorted list: [1, 2, 3, 4, 5, 6]
+Complexity
+- Best time: O(n)
+- Average/Worst time: O(n²)
+- Auxiliary space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 5. Bubble Sort
-
-**Idea:** Compare adjacent elements and swap them if they are out of order. Stop early if a pass makes no swaps.
-
-- **Best time:** `O(n)` with the early-stop flag.
-- **Average/Worst time:** `O(n²)`.
-- **Auxiliary space:** `O(1)`.
-
-```python
-
-
+<a id="program-5-bubble-sort"></a>
+Program 5: Bubble Sort
+Aim
+To sort a list in ascending order by repeatedly comparing and swapping adjacent elements.
+Program
 def bubble_sort(arr):
     n = len(arr)
     for i in range(n):
@@ -158,21 +186,22 @@ def bubble_sort(arr):
     return arr
 
 if __name__ == "__main__":
-    measure(bubble_sort, [5, 1, 4, 2, 8])
-```
+    data = [5, 1, 4, 2, 8]
+    print("Sorted list:", bubble_sort(data))
+Sample Output
+Sorted list: [1, 2, 4, 5, 8]
+Complexity
+- Best time: O(n) with early stopping
+- Average/Worst time: O(n²)
+- Auxiliary space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 6. Merge Sort
-
-**Idea:** Divide the list into halves, sort each half recursively, then merge the sorted halves.
-
-- **Best/Average/Worst time:** `O(n log n)`.
-- **Auxiliary space:** `O(n)` for temporary merged lists and recursion overhead.
-
-```python
-
-
+<a id="program-6-merge-sort"></a>
+Program 6: Merge Sort
+Aim
+To sort a list using the divide-and-conquer Merge Sort algorithm.
+Program
 def merge_sort(arr):
     if len(arr) <= 1:
         return arr
@@ -196,22 +225,21 @@ def merge_sort(arr):
     return merged
 
 if __name__ == "__main__":
-    measure(merge_sort, [38, 27, 43, 3, 9, 82, 10])
-```
+    data = [38, 27, 43, 3, 9, 82, 10]
+    print("Sorted list:", merge_sort(data))
+Sample Output
+Sorted list: [3, 9, 10, 27, 38, 43, 82]
+Complexity
+- Best/Average/Worst time: O(n log n)
+- Auxiliary space: O(n)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 7. Quick Sort
-
-**Idea:** Choose a pivot, partition values around it, then sort each partition. This version uses a last-element pivot and in-place partitioning.
-
-- **Best/Average time:** `O(n log n)`.
-- **Worst time:** `O(n²)` (for example, consistently poor pivots).
-- **Auxiliary space:** Average `O(log n)` recursion stack; worst `O(n)`.
-
-```python
-
-
+<a id="program-7-quick-sort"></a>
+Program 7: Quick Sort
+Aim
+To sort a list using the Quick Sort divide-and-conquer algorithm.
+Program
 def quick_sort(arr):
     def partition(low, high):
         pivot = arr[high]
@@ -233,21 +261,22 @@ def quick_sort(arr):
     return arr
 
 if __name__ == "__main__":
-    measure(quick_sort, [10, 7, 8, 9, 1, 5])
-```
+    data = [10, 7, 8, 9, 1, 5]
+    print("Sorted list:", quick_sort(data))
+Sample Output
+Sorted list: [1, 5, 7, 8, 9, 10]
+Complexity
+- Best/Average time: O(n log n)
+- Worst time: O(n²)
+- Auxiliary space: average O(log n), worst O(n) recursion stack
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 8. Directed Graph (DG)
-
-**Representation:** Adjacency list using a Python dictionary of lists. An edge `u -> v` is stored only in `u`'s list.
-
-- **Build time:** `O(V + E)` when initializing vertices and adding edges.
-- **Space:** `O(V + E)` for vertices and adjacency lists.
-
-```python
-
-
+<a id="program-8-directed-graph-dg"></a>
+Program 8: Directed Graph (DG)
+Aim
+To represent a directed graph using an adjacency list.
+Program
 def build_directed_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
     for u, v in edges:
@@ -257,21 +286,20 @@ def build_directed_graph(vertices, edges):
 if __name__ == "__main__":
     vertices = [0, 1, 2, 3]
     edges = [(0, 1), (0, 2), (2, 3)]
-    measure(build_directed_graph, vertices, edges)
-```
+    print("Adjacency list:", build_directed_graph(vertices, edges))
+Sample Output
+Adjacency list: {0: [1, 2], 1: [], 2: [3], 3: []}
+Complexity
+- Build time: O(V + E)
+- Space: O(V + E)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 9. Undirected Graph (UG)
-
-**Representation:** For every edge `(u, v)`, add `v` to `u`'s list and `u` to `v`'s list.
-
-- **Build time:** `O(V + E)`.
-- **Space:** `O(V + E)`; each undirected edge appears in two adjacency lists.
-
-```python
-
-
+<a id="program-9-undirected-graph-ug"></a>
+Program 9: Undirected Graph (UG)
+Aim
+To represent an undirected graph using an adjacency list.
+Program
 def build_undirected_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
     for u, v in edges:
@@ -282,21 +310,20 @@ def build_undirected_graph(vertices, edges):
 if __name__ == "__main__":
     vertices = [0, 1, 2, 3]
     edges = [(0, 1), (0, 2), (2, 3)]
-    measure(build_undirected_graph, vertices, edges)
-```
+    print("Adjacency list:", build_undirected_graph(vertices, edges))
+Sample Output
+Adjacency list: {0: [1, 2], 1: [0], 2: [0, 3], 3: [2]}
+Complexity
+- Build time: O(V + E)
+- Space: O(V + E)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 10. Directed Weighted Graph (DWG)
-
-**Representation:** Each adjacency-list entry is `(neighbor, weight)`. A directed edge `u -> v` with weight `w` is stored as `(v, w)` under `u`.
-
-- **Build time:** `O(V + E)`.
-- **Space:** `O(V + E)`.
-
-```python
-
-
+<a id="program-10-directed-weighted-graph-dwg"></a>
+Program 10: Directed Weighted Graph (DWG)
+Aim
+To represent a directed weighted graph using an adjacency list.
+Program
 def build_directed_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
     for u, v, weight in edges:
@@ -306,21 +333,20 @@ def build_directed_weighted_graph(vertices, edges):
 if __name__ == "__main__":
     vertices = ["A", "B", "C", "D"]
     edges = [("A", "B", 5), ("A", "C", 2), ("C", "D", 7)]
-    measure(build_directed_weighted_graph, vertices, edges)
-```
+    print("Adjacency list:", build_directed_weighted_graph(vertices, edges))
+Sample Output
+Adjacency list: {'A': [('B', 5), ('C', 2)], 'B': [], 'C': [('D', 7)], 'D': []}
+Complexity
+- Build time: O(V + E)
+- Space: O(V + E)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 11. Undirected Weighted Graph (UWG)
-
-**Representation:** For each weighted edge `(u, v, w)`, store `(v, w)` under `u` and `(u, w)` under `v`.
-
-- **Build time:** `O(V + E)`.
-- **Space:** `O(V + E)`; each edge is stored twice.
-
-```python
-
-
+<a id="program-11-undirected-weighted-graph-uwg"></a>
+Program 11: Undirected Weighted Graph (UWG)
+Aim
+To represent an undirected weighted graph using an adjacency list.
+Program
 def build_undirected_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
     for u, v, weight in edges:
@@ -331,16 +357,20 @@ def build_undirected_weighted_graph(vertices, edges):
 if __name__ == "__main__":
     vertices = ["A", "B", "C", "D"]
     edges = [("A", "B", 5), ("A", "C", 2), ("C", "D", 7)]
-    measure(build_undirected_weighted_graph, vertices, edges)
-```
+    print("Adjacency list:", build_undirected_weighted_graph(vertices, edges))
+Sample Output
+Adjacency list: {'A': [('B', 5), ('C', 2)], 'B': [('A', 5)], 'C': [('A', 2), ('D', 7)], 'D': [('C', 7)]}
+Complexity
+- Build time: O(V + E)
+- Space: O(V + E)
+Back to Index
+<div style="page-break-after: always;"></div>
 
----
-
-## 12. BFS and DFS
-
-**Question:** Traverse an undirected graph using Breadth-First Search and Depth-First Search.
-
-```python
+<a id="program-12-bfs-and-dfs"></a>
+Program 12: Breadth-First Search (BFS) and Depth-First Search (DFS)
+Aim
+To traverse an undirected graph using BFS and DFS.
+Program
 from collections import deque
 
 class Node:
@@ -364,13 +394,15 @@ class Graph:
     def BFS(self, start):
         visited = {start}
         queue = deque([start])
+        order = []
         while queue:
             node = queue.popleft()
-            print(node.data, end=" ")
+            order.append(node.data)
             for neighbor in node.neighbors:
                 if neighbor not in visited:
                     visited.add(neighbor)
                     queue.append(neighbor)
+        print(*order)
 
     def DFS(self, start, visited=None):
         if visited is None:
@@ -395,20 +427,25 @@ graph.add_edge(D, E)
 
 print("BFS:")
 graph.BFS(A)
-print("\nDFS:")
+print("DFS:")
 graph.DFS(A)
-```
+print()
+Sample Output
+BFS:
+A B C D E
+DFS:
+A B D C E
+Complexity
+- Time: O(V + E) for both traversals
+- Auxiliary space: O(V)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(V + E)` for both
-- **Space:** `O(V)` auxiliary space
-
----
-
-## 13. Dijkstra Algorithm
-
-**Question:** Find shortest distances from a source node when all edge weights are non-negative.
-
-```python
+<a id="program-13-dijkstra-algorithm"></a>
+Program 13: Dijkstra Algorithm
+Aim
+To find the shortest distances from a source vertex in a graph with non-negative edge weights.
+Program
 class Node:
     def __init__(self, data):
         self.data = data
@@ -424,7 +461,7 @@ class Graph:
         return node
 
     def add_edge(self, node1, node2, weight):
-        node1.neighbors.append((node2, weight))  # directed edge
+        node1.neighbors.append((node2, weight))
 
     def dijkstra(self, source):
         distance = {node: float("inf") for node in self.nodes}
@@ -457,20 +494,25 @@ g.add_edge(A, C, 1)
 g.add_edge(C, B, 2)
 g.add_edge(B, D, 1)
 g.add_edge(C, D, 5)
+
 for node, dist in g.dijkstra(A).items():
     print(node.data, dist)
-```
+Sample Output
+A 0
+B 3
+C 1
+D 4
+Complexity
+- Time: O(V² + E) for this implementation
+- Auxiliary space: O(V)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(V² + E)` for this implementation
-- **Space:** `O(V)` auxiliary space
-
----
-
-## 14. Bellman-Ford Algorithm
-
-**Question:** Find shortest distances with possible negative edges and detect reachable negative-weight cycles.
-
-```python
+<a id="program-14-bellman-ford-algorithm"></a>
+Program 14: Bellman-Ford Algorithm
+Aim
+To find shortest distances when edges may have negative weights and detect reachable negative-weight cycles.
+Program
 class Node:
     def __init__(self, data):
         self.data = data
@@ -486,11 +528,12 @@ class Graph:
         return node
 
     def add_edge(self, node1, node2, weight):
-        node1.neighbors.append((node2, weight))  # directed edge
+        node1.neighbors.append((node2, weight))
 
     def bellman_ford(self, source):
         distance = {node: float("inf") for node in self.nodes}
         distance[source] = 0
+
         for _ in range(len(self.nodes) - 1):
             changed = False
             for node in self.nodes:
@@ -505,7 +548,8 @@ class Graph:
 
         for node in self.nodes:
             for neighbor, weight in node.neighbors:
-                if distance[node] != float("inf") and distance[node] + weight < distance[neighbor]:
+                if (distance[node] != float("inf")
+                        and distance[node] + weight < distance[neighbor]):
                     print("Negative weight cycle detected!")
                     return None
         return distance
@@ -519,22 +563,27 @@ g.add_edge(A, B, 4)
 g.add_edge(A, C, 5)
 g.add_edge(B, C, -2)
 g.add_edge(C, D, 3)
+
 result = g.bellman_ford(A)
 if result is not None:
     for node, dist in result.items():
         print(node.data, dist)
-```
+Sample Output
+A 0
+B 4
+C 2
+D 5
+Complexity
+- Time: O(VE)
+- Auxiliary space: O(V)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(VE)`
-- **Space:** `O(V)` auxiliary space
-
----
-
-## 15. Prim's Algorithm
-
-**Question:** Find a minimum spanning tree of a connected, undirected, weighted graph.
-
-```python
+<a id="program-15-prims-algorithm"></a>
+Program 15: Prim's Algorithm
+Aim
+To find a Minimum Spanning Tree (MST) of a connected, undirected, weighted graph using Prim's algorithm.
+Program
 class Node:
     def __init__(self, data):
         self.data = data
@@ -586,22 +635,28 @@ g.add_edge(B, D, 4)
 g.add_edge(C, D, 5)
 g.add_edge(C, E, 6)
 g.add_edge(D, E, 2)
+
 mst, cost = g.prim(A)
 for u, v, weight in mst:
     print(u.data, "--", weight, "--", v.data)
 print("Total Cost =", cost)
-```
+Sample Output
+A -- 2 -- B
+B -- 1 -- C
+B -- 4 -- D
+D -- 2 -- E
+Total Cost = 9
+Complexity
+- Time: O(V² + E) for this implementation
+- Auxiliary space: O(V)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(V² + E)` for this implementation
-- **Space:** `O(V)` auxiliary space
-
----
-
-## 16. Kruskal's Algorithm
-
-**Question:** Find a minimum spanning tree by choosing edges in ascending weight order.
-
-```python
+<a id="program-16-kruskals-algorithm"></a>
+Program 16: Kruskal's Algorithm
+Aim
+To find a Minimum Spanning Tree by selecting edges in increasing order of weight while avoiding cycles.
+Program
 class Node:
     def __init__(self, data):
         self.data = data
@@ -628,6 +683,7 @@ class Graph:
                 if index[node] < index[neighbor]:
                     edges.append((weight, node, neighbor))
         edges.sort()
+
         parent = {node: node for node in self.nodes}
         rank = {node: 0 for node in self.nodes}
 
@@ -637,16 +693,16 @@ class Graph:
             return parent[node]
 
         def union(a, b):
-            ra, rb = find(a), find(b)
-            if ra == rb:
+            root_a, root_b = find(a), find(b)
+            if root_a == root_b:
                 return False
-            if rank[ra] < rank[rb]:
-                parent[ra] = rb
-            elif rank[ra] > rank[rb]:
-                parent[rb] = ra
+            if rank[root_a] < rank[root_b]:
+                parent[root_a] = root_b
+            elif rank[root_a] > rank[root_b]:
+                parent[root_b] = root_a
             else:
-                parent[rb] = ra
-                rank[ra] += 1
+                parent[root_b] = root_a
+                rank[root_a] += 1
             return True
 
         mst = []
@@ -672,22 +728,28 @@ g.add_edge(B, D, 4)
 g.add_edge(C, D, 5)
 g.add_edge(C, E, 6)
 g.add_edge(D, E, 2)
+
 mst, cost = g.kruskal()
 for u, v, weight in mst:
     print(u.data, "--", weight, "--", v.data)
 print("Total Cost =", cost)
-```
+Sample Output
+B -- 1 -- C
+A -- 2 -- B
+D -- 2 -- E
+B -- 4 -- D
+Total Cost = 9
+Complexity
+- Time: O(E log E)
+- Space: O(V + E)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(E log E)`
-- **Space:** `O(V + E)`
-
----
-
-## 17. Plot Complexity Curves
-
-**Question:** Plot `log(n)`, `n`, `n log(n)`, and `n²` using Matplotlib.
-
-```python
+<a id="program-17-plot-complexity-curves"></a>
+Program 17: Plot Complexity Curves
+Aim
+To plot and compare the growth rates of log(n), n, n log(n), and n² using Matplotlib.
+Program
 import matplotlib.pyplot as plt
 import math
 
@@ -707,18 +769,19 @@ plt.ylabel("Operations (illustrative)")
 plt.grid(True)
 plt.legend()
 plt.show()
-```
+Sample Output
+A line graph displaying the four growth curves: log(n), n, n log(n), and n².
+Complexity
+- Time: O(n) to generate the value lists
+- Space: O(n)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(n)` to generate the value lists
-- **Space:** `O(n)`
-
----
-
-## 18. Measure Execution Time
-
-**Question:** Measure the execution time of a code block.
-
-```python
+<a id="program-18-measure-execution-time"></a>
+Program 18: Measure Execution Time
+Aim
+To measure the time taken by a Python code block using time.perf_counter().
+Program
 import time
 
 start = time.perf_counter()
@@ -727,18 +790,19 @@ for i in range(1_000_000):
 end = time.perf_counter()
 
 print("Execution Time:", end - start, "seconds")
-```
+Sample Output
+Execution Time: (varies by computer) seconds
+Complexity
+- Time: O(n) for the loop
+- Space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(n)` for the loop
-- **Space:** `O(1)`
-
----
-
-## 19. Measure Memory Usage
-
-**Question:** Measure current and peak traced Python memory allocations.
-
-```python
+<a id="program-19-measure-memory-usage"></a>
+Program 19: Measure Memory Usage
+Aim
+To measure current and peak traced Python memory allocations using tracemalloc.
+Program
 import tracemalloc
 
 tracemalloc.start()
@@ -747,18 +811,20 @@ current, peak = tracemalloc.get_traced_memory()
 print("Current Memory:", current, "bytes")
 print("Peak Memory:", peak, "bytes")
 tracemalloc.stop()
-```
+Sample Output
+Current Memory: (varies by Python version and system) bytes
+Peak Memory: (varies by Python version and system) bytes
+Complexity
+- Time: O(n) to create the list
+- Space: O(n) for the list
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(n)` to create the list
-- **Space:** `O(n)` for the list
-
----
-
-## 20. Class Method and Static Method
-
-**Question:** Demonstrate class attributes, instance attributes, class methods, and static methods.
-
-```python
+<a id="program-20-class-method-and-static-method"></a>
+Program 20: Class Method and Static Method
+Aim
+To demonstrate class attributes, instance attributes, class methods, and static methods in Python.
+Program
 class Test:
     a = 20
 
@@ -783,18 +849,24 @@ Test.clsTest()
 Test.stTest()
 print("out", Test.a)
 print("instance", t1.a)
-```
+Sample Output
+out 20
+static 10
+class 20
+static 10
+out 90
+instance 40
+Complexity
+- Time: O(1) for these operations
+- Space: O(1)
+Back to Index
+<div style="page-break-after: always;"></div>
 
-- **Time:** `O(1)` for these operations
-- **Space:** `O(1)`
-
----
-
-## 21. Delete an Object
-
-**Question:** Delete an object attribute and then delete the variable referring to the object.
-
-```python
+<a id="program-21-delete-an-object"></a>
+Program 21: Delete an Object
+Aim
+To demonstrate deleting an object attribute and deleting the variable that refers to an object.
+Program
 class Person:
     def __init__(self, name, age):
         self.name = name
@@ -805,12 +877,15 @@ class Person:
 
 p1 = Person("John", 36)
 p1.myfunc()
+
 del p1.age
-# print(p1.age)  # AttributeError: age was deleted
+# print(p1.age)  # Raises AttributeError because age was deleted
 
 del p1
-# print(p1)  # NameError: p1 no longer exists
-```
-
-- **Time:** `O(1)` for these simple operations
-- **Space:** The object is freed when no references remain; `del` removes a reference, not necessarily the object immediately.
+# print(p1)  # Raises NameError because p1 no longer exists
+Sample Output
+Hello my name is John
+Complexity
+- Time: O(1) for these simple operations
+- Space: del removes a reference or attribute; the object is freed when no references remain.
+Back to Index
