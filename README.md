@@ -1,67 +1,70 @@
 <div align="center">
 
-MODY UNIVERSITY OF SCIENCE AND TECHNOLOGY
-School of Engineering and Technology
+<h1>MODY UNIVERSITY OF SCIENCE AND TECHNOLOGY</h1>
+
+<h3>School of Engineering and Technology</h3>
 
 <img width="154" height="157" alt="Mody_University_logo" src="https://github.com/user-attachments/assets/11e32514-7869-4f2d-afc9-b45171b58488" />
 
+<h2>DESIGN AND ANALYSIS OF ALGORITHMS LAB</h2>
 
+<h2>LAB RECORD</h2>
 
+<br>
 
-DESIGN AND ANALYSIS OF ALGORITHMS LAB
-LAB RECORD
+**Student Name:** Hanshika Mukati
 
+**Enrollment Number:** 240041
 
+**Faculty Name:** Dr. Prevesh Kumar Bishnoi
 
-Student Name: Hanshika Mukati
+<br>
 
-Enrollment Number: 240041
-
-Faculty Name: Dr. Prevesh Kumar Bishnoi
-
-
-
-Mody University of Science and Technology
+**Mody University of Science and Technology**
 
 School of Engineering and Technology
 
 Lakshmangarh, Rajasthan
+
 </div>
 
 <div style="page-break-after: always;"></div>
 
 <a id="index"></a>
-INDEX
-<table style="width:100%; border-collapse:collapse;">
-  <tr><th style="width:10%;">S. No.</th><th style="width:65%;">Program</th><th style="width:25%;">Link</th></tr>
-  <tr><td>1</td><td>Linear Search</td><td><a href="#program-1-linear-search">Program 1</a></td></tr>
-  <tr><td>2</td><td>Binary Search</td><td><a href="#program-2-binary-search">Program 2</a></td></tr>
-  <tr><td>3</td><td>Selection Sort</td><td><a href="#program-3-selection-sort">Program 3</a></td></tr>
-  <tr><td>4</td><td>Insertion Sort</td><td><a href="#program-4-insertion-sort">Program 4</a></td></tr>
-  <tr><td>5</td><td>Bubble Sort</td><td><a href="#program-5-bubble-sort">Program 5</a></td></tr>
-  <tr><td>6</td><td>Merge Sort</td><td><a href="#program-6-merge-sort">Program 6</a></td></tr>
-  <tr><td>7</td><td>Quick Sort</td><td><a href="#program-7-quick-sort">Program 7</a></td></tr>
-  <tr><td>8</td><td>Directed Graph (DG)</td><td><a href="#program-8-directed-graph-dg">Program 8</a></td></tr>
-  <tr><td>9</td><td>Undirected Graph (UG)</td><td><a href="#program-9-undirected-graph-ug">Program 9</a></td></tr>
-  <tr><td>10</td><td>Directed Weighted Graph (DWG)</td><td><a href="#program-10-directed-weighted-graph-dwg">Program 10</a></td></tr>
-  <tr><td>11</td><td>Undirected Weighted Graph (UWG)</td><td><a href="#program-11-undirected-weighted-graph-uwg">Program 11</a></td></tr>
-  <tr><td>12</td><td>BFS and DFS</td><td><a href="#program-12-bfs-and-dfs">Program 12</a></td></tr>
-  <tr><td>13</td><td>Dijkstra Algorithm</td><td><a href="#program-13-dijkstra-algorithm">Program 13</a></td></tr>
-  <tr><td>14</td><td>Bellman-Ford Algorithm</td><td><a href="#program-14-bellman-ford-algorithm">Program 14</a></td></tr>
-  <tr><td>15</td><td>Prim's Algorithm</td><td><a href="#program-15-prims-algorithm">Program 15</a></td></tr>
-  <tr><td>16</td><td>Kruskal's Algorithm</td><td><a href="#program-16-kruskals-algorithm">Program 16</a></td></tr>
-  <tr><td>17</td><td>Plot Complexity Curves</td><td><a href="#program-17-plot-complexity-curves">Program 17</a></td></tr>
-  
-</table>
+
+# INDEX
+
+| S. No. | Program | Link |
+|:------:|:--------|:-----|
+| 1 | Linear Search | [Program 1](#program-1-linear-search) |
+| 2 | Binary Search | [Program 2](#program-2-binary-search) |
+| 3 | Selection Sort | [Program 3](#program-3-selection-sort) |
+| 4 | Insertion Sort | [Program 4](#program-4-insertion-sort) |
+| 5 | Bubble Sort | [Program 5](#program-5-bubble-sort) |
+| 6 | Merge Sort | [Program 6](#program-6-merge-sort) |
+| 7 | Quick Sort | [Program 7](#program-7-quick-sort) |
+| 8 | Directed Graph (DG) | [Program 8](#program-8-directed-graph-dg) |
+| 9 | Undirected Graph (UG) | [Program 9](#program-9-undirected-graph-ug) |
+| 10 | Directed Weighted Graph (DWG) | [Program 10](#program-10-directed-weighted-graph-dwg) |
+| 11 | Undirected Weighted Graph (UWG) | [Program 11](#program-11-undirected-weighted-graph-uwg) |
+| 12 | BFS and DFS | [Program 12](#program-12-bfs-and-dfs) |
+| 13 | Dijkstra Algorithm | [Program 13](#program-13-dijkstra-algorithm) |
+| 14 | Bellman-Ford Algorithm | [Program 14](#program-14-bellman-ford-algorithm) |
+| 15 | Prim's Algorithm | [Program 15](#program-15-prims-algorithm) |
+| 16 | Kruskal's Algorithm | [Program 16](#program-16-kruskals-algorithm) |
+| 17 | Plot Complexity Curves | [Program 17](#program-17-plot-complexity-curves) |
 
 <div style="page-break-after: always;"></div>
 
-<div style="page-break-after: always;"></div>
+# Program 1: Linear Search
 
-Program 1: Linear Search
-Aim
+### Aim
+
 To write a Python program to find the position of a target element using Linear Search.
-Program
+
+### Program
+
+```python
 def linear_search(arr, target):
     for index, value in enumerate(arr):
         if value == target:
@@ -78,21 +81,35 @@ if __name__ == "__main__":
         print("Element found at index:", result)
     else:
         print("Element not found")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Array: [12, 7, 25, 3, 18]
 Target: 3
 Element found at index: 3
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best Time: O(1)
 - Average/Worst Time: O(n)
 - Auxiliary Space: O(1)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 2: Binary Search
-Aim
+# Program 2: Binary Search
+
+### Aim
+
 To write a Python program to search for an element in a sorted list using Binary Search.
-Program
+
+### Program
+
+```python
 def binary_search(arr, target):
     left, right = 0, len(arr) - 1
 
@@ -118,23 +135,37 @@ if __name__ == "__main__":
         print("Element found at index:", result)
     else:
         print("Element not found")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Sorted array: [3, 7, 12, 18, 25, 31]
 Target: 18
 Element found at index: 3
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best Time: O(1)
 - Average/Worst Time: O(log n)
 - Auxiliary Space: O(1)
-Note: Binary Search requires the input list to be sorted.
 
-Back to Index
+**Note:** Binary Search requires the input list to be sorted.
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 3: Selection Sort
-Aim
+# Program 3: Selection Sort
+
+### Aim
+
 To write a Python program to sort a list using Selection Sort.
-Program
+
+### Program
+
+```python
 def selection_sort(arr):
     n = len(arr)
     for i in range(n - 1):
@@ -149,19 +180,33 @@ if __name__ == "__main__":
     data = [64, 25, 12, 22, 11]
     print("Original array:", data)
     print("Sorted array:", selection_sort(data.copy()))
-Sample Output
+```
+
+### Sample Output
+
+```text
 Original array: [64, 25, 12, 22, 11]
 Sorted array: [11, 12, 22, 25, 64]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best/Average/Worst Time: O(n²)
 - Auxiliary Space: O(1)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 4: Insertion Sort
-Aim
+# Program 4: Insertion Sort
+
+### Aim
+
 To write a Python program to sort a list using Insertion Sort.
-Program
+
+### Program
+
+```python
 def insertion_sort(arr):
     for i in range(1, len(arr)):
         key = arr[i]
@@ -179,20 +224,34 @@ if __name__ == "__main__":
     data = [5, 2, 4, 6, 1, 3]
     print("Original array:", data)
     print("Sorted array:", insertion_sort(data.copy()))
-Sample Output
+```
+
+### Sample Output
+
+```text
 Original array: [5, 2, 4, 6, 1, 3]
 Sorted array: [1, 2, 3, 4, 5, 6]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best Time: O(n)
 - Average/Worst Time: O(n²)
 - Auxiliary Space: O(1)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 5: Bubble Sort
-Aim
+# Program 5: Bubble Sort
+
+### Aim
+
 To write a Python program to sort a list using Bubble Sort.
-Program
+
+### Program
+
+```python
 def bubble_sort(arr):
     n = len(arr)
     for i in range(n):
@@ -212,20 +271,34 @@ if __name__ == "__main__":
     data = [5, 1, 4, 2, 8]
     print("Original array:", data)
     print("Sorted array:", bubble_sort(data.copy()))
-Sample Output
+```
+
+### Sample Output
+
+```text
 Original array: [5, 1, 4, 2, 8]
 Sorted array: [1, 2, 4, 5, 8]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best Time: O(n) with early stopping
 - Average/Worst Time: O(n²)
 - Auxiliary Space: O(1)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 6: Merge Sort
-Aim
+# Program 6: Merge Sort
+
+### Aim
+
 To write a Python program to sort a list using the Merge Sort algorithm.
-Program
+
+### Program
+
+```python
 def merge_sort(arr):
     if len(arr) <= 1:
         return arr
@@ -253,19 +326,33 @@ if __name__ == "__main__":
     data = [38, 27, 43, 3, 9, 82, 10]
     print("Original array:", data)
     print("Sorted array:", merge_sort(data))
-Sample Output
+```
+
+### Sample Output
+
+```text
 Original array: [38, 27, 43, 3, 9, 82, 10]
 Sorted array: [3, 9, 10, 27, 38, 43, 82]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best/Average/Worst Time: O(n log n)
 - Auxiliary Space: O(n)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 7: Quick Sort
-Aim
+# Program 7: Quick Sort
+
+### Aim
+
 To write a Python program to sort a list using the Quick Sort algorithm.
-Program
+
+### Program
+
+```python
 def quick_sort(arr):
     def partition(low, high):
         pivot = arr[high]
@@ -292,20 +379,34 @@ if __name__ == "__main__":
     data = [10, 7, 8, 9, 1, 5]
     print("Original array:", data)
     print("Sorted array:", quick_sort(data.copy()))
-Sample Output
+```
+
+### Sample Output
+
+```text
 Original array: [10, 7, 8, 9, 1, 5]
 Sorted array: [1, 5, 7, 8, 9, 10]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Best/Average Time: O(n log n)
 - Worst Time: O(n²)
 - Auxiliary Space: Average O(log n), worst O(n) recursion stack
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 8: Directed Graph (DG)
-Aim
+# Program 8: Directed Graph (DG)
+
+### Aim
+
 To write a Python program to represent a directed graph using an adjacency list.
-Program
+
+### Program
+
+```python
 def build_directed_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
 
@@ -322,22 +423,36 @@ if __name__ == "__main__":
     print("Directed Graph (Adjacency List):")
     for vertex in graph:
         print(f"{vertex} -> {graph[vertex]}")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Directed Graph (Adjacency List):
 0 -> [1, 2]
 1 -> []
 2 -> [3]
 3 -> []
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Build Time: O(V + E)
 - Space: O(V + E)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 9: Undirected Graph (UG)
-Aim
+# Program 9: Undirected Graph (UG)
+
+### Aim
+
 To write a Python program to represent an undirected graph using an adjacency list.
-Program
+
+### Program
+
+```python
 def build_undirected_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
 
@@ -355,22 +470,36 @@ if __name__ == "__main__":
     print("Undirected Graph (Adjacency List):")
     for vertex in graph:
         print(f"{vertex} -> {graph[vertex]}")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Undirected Graph (Adjacency List):
 0 -> [1, 2]
 1 -> [0]
 2 -> [0, 3]
 3 -> [2]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Build Time: O(V + E)
 - Space: O(V + E)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 10: Directed Weighted Graph (DWG)
-Aim
+# Program 10: Directed Weighted Graph (DWG)
+
+### Aim
+
 To write a Python program to represent a directed weighted graph using an adjacency list.
-Program
+
+### Program
+
+```python
 def build_directed_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
 
@@ -387,22 +516,36 @@ if __name__ == "__main__":
     print("Directed Weighted Graph (Adjacency List):")
     for vertex in graph:
         print(f"{vertex} -> {graph[vertex]}")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Directed Weighted Graph (Adjacency List):
 A -> [('B', 5), ('C', 2)]
 B -> []
 C -> [('D', 7)]
 D -> []
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Build Time: O(V + E)
 - Space: O(V + E)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 11: Undirected Weighted Graph (UWG)
-Aim
+# Program 11: Undirected Weighted Graph (UWG)
+
+### Aim
+
 To write a Python program to represent an undirected weighted graph using an adjacency list.
-Program
+
+### Program
+
+```python
 def build_undirected_weighted_graph(vertices, edges):
     graph = {vertex: [] for vertex in vertices}
 
@@ -420,22 +563,36 @@ if __name__ == "__main__":
     print("Undirected Weighted Graph (Adjacency List):")
     for vertex in graph:
         print(f"{vertex} -> {graph[vertex]}")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Undirected Weighted Graph (Adjacency List):
 A -> [('B', 5), ('C', 2)]
 B -> [('A', 5)]
 C -> [('A', 2), ('D', 7)]
 D -> [('C', 7)]
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Build Time: O(V + E)
 - Space: O(V + E)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 12: BFS and DFS
-Aim
+# Program 12: BFS and DFS
+
+### Aim
+
 To write a Python program to traverse an undirected graph using Breadth-First Search (BFS) and Depth-First Search (DFS).
-Program
+
+### Program
+
+```python
 from collections import deque
 
 class Node:
@@ -499,21 +656,35 @@ if __name__ == "__main__":
     print("\nDFS Traversal:")
     graph.DFS(A)
     print()
-Sample Output
+```
+
+### Sample Output
+
+```text
 BFS Traversal:
 A B C D E
 DFS Traversal:
 A B D C E
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Time for BFS and DFS: O(V + E)
 - Auxiliary Space: O(V)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 13: Dijkstra Algorithm
-Aim
+# Program 13: Dijkstra Algorithm
+
+### Aim
+
 To write a Python program to find shortest distances from a source vertex in a directed graph with non-negative edge weights using Dijkstra's algorithm.
-Program
+
+### Program
+
+```python
 class Node:
     def __init__(self, data):
         self.data = data
@@ -574,24 +745,38 @@ if __name__ == "__main__":
     print("Shortest distances from A:")
     for node, distance in distances.items():
         print(f"{node.data}: {distance if distance != float('inf') else 'Infinity'}")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Shortest distances from A:
 A: 0
 B: 3
 C: 1
 D: 4
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Time: O(V² + E) for this implementation
 - Auxiliary Space: O(V)
-Note: Dijkstra's algorithm does not support negative edge weights.
 
-Back to Index
+**Note:** Dijkstra's algorithm does not support negative edge weights.
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 14: Bellman-Ford Algorithm
-Aim
+# Program 14: Bellman-Ford Algorithm
+
+### Aim
+
 To write a Python program to find shortest distances from a source vertex when negative edge weights may exist and to detect reachable negative-weight cycles.
-Program
+
+### Program
+
+```python
 class Node:
     def __init__(self, data):
         self.data = data
@@ -653,22 +838,36 @@ if __name__ == "__main__":
         print("Shortest distances from A:")
         for node, distance in distances.items():
             print(f"{node.data}: {distance if distance != float('inf') else 'Infinity'}")
-Sample Output
+```
+
+### Sample Output
+
+```text
 Shortest distances from A:
 A: 0
 B: 4
 C: 2
 D: 5
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Time: O(VE)
 - Auxiliary Space: O(V)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 15: Prim's Algorithm
-Aim
+# Program 15: Prim's Algorithm
+
+### Aim
+
 To write a Python program to find a Minimum Spanning Tree (MST) of a connected, undirected, weighted graph using Prim's algorithm.
-Program
+
+### Program
+
+```python
 class Node:
     def __init__(self, data):
         self.data = data
@@ -733,23 +932,37 @@ if __name__ == "__main__":
     for u, v, weight in mst:
         print(f"{u.data} -- {weight} -- {v.data}")
     print("Total Cost =", total_cost)
-Sample Output
+```
+
+### Sample Output
+
+```text
 Edges in the Minimum Spanning Tree:
 A -- 2 -- B
 B -- 1 -- C
 B -- 4 -- D
 D -- 2 -- E
 Total Cost = 9
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Time: O(V² + E) for this implementation
 - Auxiliary Space: O(V)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 16: Kruskal's Algorithm
-Aim
+# Program 16: Kruskal's Algorithm
+
+### Aim
+
 To write a Python program to find a Minimum Spanning Tree using Kruskal's algorithm and Disjoint Set Union (DSU).
-Program
+
+### Program
+
+```python
 class Node:
     def __init__(self, data):
         self.data = data
@@ -837,23 +1050,37 @@ if __name__ == "__main__":
     for u, v, weight in mst:
         print(f"{u.data} -- {weight} -- {v.data}")
     print("Total Cost =", total_cost)
-Sample Output
+```
+
+### Sample Output
+
+```text
 Edges in the Minimum Spanning Tree:
 B -- 1 -- C
 A -- 2 -- B
 D -- 2 -- E
 B -- 4 -- D
 Total Cost = 9
-Time and Space Complexity
+```
+
+### Time and Space Complexity
+
 - Time: O(E log E)
 - Space: O(V + E)
-Back to Index
+
+[Back to Index](#index)
+
 <div style="page-break-after: always;"></div>
 
-Program 17: Plot Complexity Curves
-Aim
+# Program 17: Plot Complexity Curves
+
+### Aim
+
 To write a Python program to plot the growth of log(n), n, n log(n), and n² using Matplotlib.
-Program
+
+### Program
+
+```python
 import matplotlib.pyplot as plt
 import math
 
@@ -875,9 +1102,15 @@ plt.grid(True)
 plt.legend()
 plt.tight_layout()
 plt.show()
-Sample Output
+```
+
+### Sample Output
+
 A line graph appears with four curves labelled log(n), n, n log(n), and n². The log(n) curve grows most slowly, while n² grows most rapidly among the plotted curves.
-Time and Space Complexity
+
+### Time and Space Complexity
+
 - Time: O(n) to generate the value lists for n input points
 - Space: O(n)
-Back to Index
+
+[Back to Index](#index)
