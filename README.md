@@ -1119,6 +1119,122 @@ A line graph appears with four curves labelled log(n), n, n log(n), and n². The
 
 [Back to Index](#index)
 
+# Program 18: Complexity Comparison of Prim's and Kruskal's Algorithms
+
+### Aim
+
+To compare the time complexities of Prim's and Kruskal's Minimum Spanning Tree (MST) algorithms using graphical representation.
+
+### Program
+
+```python
+import matplotlib.pyplot as plt
+import math
+
+V = [10, 20, 30, 40, 50]
+
+# Prim's Algorithm: O(V^2)
+prim = [v**2 for v in V]
+
+# Kruskal's Algorithm: O(E log E)
+# Assuming a dense graph
+E = [v * (v - 1) // 2 for v in V]
+kruskal = [e * math.log2(e) for e in E]
+
+plt.plot(V, prim, marker='o', label="Prim's O(V^2)")
+plt.plot(V, kruskal, marker='s', label="Kruskal's O(E log E)")
+
+plt.xlabel("Number of Vertices (V)")
+plt.ylabel("Time Complexity")
+plt.title("Prim's vs Kruskal's Algorithm")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.show()
+```
+
+### Sample Output
+
+A line graph appears comparing the theoretical time complexities of Prim's and Kruskal's algorithms for different numbers of vertices.
+
+### Time and Space Complexity
+
+**Prim's Algorithm**
+- Time (Adjacency Matrix): O(V²)
+- Time (Binary Heap + Adjacency List): O((V + E) log V)
+- Auxiliary Space: O(V)
+
+**Kruskal's Algorithm**
+- Time: O(E log E)
+- Auxiliary Space: O(V + E)
+
+**Note:** Prim's algorithm is generally suitable for dense graphs, while Kruskal's algorithm is often suitable for sparse graphs.
+
+[Back to Index](#index)
+
+
+# Program 19: Complexity Comparison of Dijkstra's and Bellman-Ford Algorithms
+
+### Aim
+
+To compare the time complexities of Dijkstra's and Bellman-Ford shortest path algorithms using graphical representation.
+
+### Program
+
+```python
+import matplotlib.pyplot as plt
+import math
+
+V = [10, 20, 30, 40, 50]
+
+# Assuming a dense graph
+E = [v * (v - 1) // 2 for v in V]
+
+# Dijkstra's Algorithm: O((V+E) log V)
+dijkstra = [
+    (v + e) * math.log2(v)
+    for v, e in zip(V, E)
+]
+
+# Bellman-Ford Algorithm: O(V*E)
+bellman_ford = [
+    v * e for v, e in zip(V, E)
+]
+
+plt.plot(V, dijkstra, marker='o',
+         label="Dijkstra's O((V+E) log V)")
+
+plt.plot(V, bellman_ford, marker='s',
+         label="Bellman-Ford O(V*E)")
+
+plt.xlabel("Number of Vertices (V)")
+plt.ylabel("Time Complexity")
+plt.title("Dijkstra's vs Bellman-Ford Algorithm")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.show()
+```
+
+### Sample Output
+
+A line graph appears comparing the theoretical time complexities of Dijkstra's and Bellman-Ford algorithms for different numbers of vertices.
+
+### Time and Space Complexity
+
+**Dijkstra's Algorithm**
+- Time (Binary Heap): O((V + E) log V)
+- Auxiliary Space: O(V + E)
+
+**Bellman-Ford Algorithm**
+- Time: O(V × E)
+- Auxiliary Space: O(V)
+
+**Note:** Dijkstra's algorithm does not support negative edge weights, whereas Bellman-Ford supports negative edge weights and can detect negative weight cycles.
+
+[Back to Index](#index)
+
+
 
 # Program 18: Complexity Comparison of Prim's and Kruskal's Algorithms
 
