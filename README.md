@@ -1118,3 +1118,313 @@ A line graph appears with four curves labelled log(n), n, n log(n), and n². The
 - Space: O(n)
 
 [Back to Index](#index)
+
+
+# Program 18: Complexity Comparison of Prim's and Kruskal's Algorithms
+
+### Aim
+
+To compare the time complexities of Prim's and Kruskal's Minimum Spanning Tree (MST) algorithms using graphical representation.
+
+### Program
+
+```python
+import matplotlib.pyplot as plt
+import math
+
+V = [10, 20, 30, 40, 50]
+
+# Prim's Algorithm: O(V^2)
+prim = [v**2 for v in V]
+
+# Kruskal's Algorithm: O(E log E)
+# Assuming a dense graph
+E = [v * (v - 1) // 2 for v in V]
+kruskal = [e * math.log2(e) for e in E]
+
+plt.plot(V, prim, marker='o', label="Prim's O(V^2)")
+plt.plot(V, kruskal, marker='s', label="Kruskal's O(E log E)")
+
+plt.xlabel("Number of Vertices (V)")
+plt.ylabel("Time Complexity")
+plt.title("Prim's vs Kruskal's Algorithm")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.show()
+```
+
+### Sample Output
+
+A line graph appears comparing the theoretical time complexities of Prim's and Kruskal's algorithms for different numbers of vertices. Both curves show their growth rates as the graph size increases.
+
+### Time and Space Complexity
+
+**Prim's Algorithm**
+- Time (Adjacency Matrix): O(V²)
+- Time (Binary Heap + Adjacency List): O((V + E) log V)
+- Auxiliary Space: O(V)
+
+**Kruskal's Algorithm**
+- Time: O(E log E)
+- Auxiliary Space: O(V + E)
+
+**Note:** Prim's algorithm is generally suitable for dense graphs, while Kruskal's algorithm is often suitable for sparse graphs.
+
+[Back to Index](#index)
+
+
+# Program 19: Complexity Comparison of Dijkstra's and Bellman-Ford Algorithms
+
+### Aim
+
+To compare the time complexities of Dijkstra's and Bellman-Ford shortest path algorithms using graphical representation.
+
+### Program
+
+```python
+import matplotlib.pyplot as plt
+import math
+
+V = [10, 20, 30, 40, 50]
+
+# Assuming a dense graph
+E = [v * (v - 1) // 2 for v in V]
+
+# Dijkstra's Algorithm: O((V+E) log V)
+dijkstra = [
+    (v + e) * math.log2(v)
+    for v, e in zip(V, E)
+]
+
+# Bellman-Ford Algorithm: O(V*E)
+bellman_ford = [
+    v * e for v, e in zip(V, E)
+]
+
+plt.plot(V, dijkstra, marker='o',
+         label="Dijkstra's O((V+E) log V)")
+
+plt.plot(V, bellman_ford, marker='s',
+         label="Bellman-Ford O(V*E)")
+
+plt.xlabel("Number of Vertices (V)")
+plt.ylabel("Time Complexity")
+plt.title("Dijkstra's vs Bellman-Ford Algorithm")
+plt.legend()
+plt.grid(True)
+plt.tight_layout()
+plt.show()
+```
+
+### Sample Output
+
+A line graph appears comparing the theoretical time complexities of Dijkstra's and Bellman-Ford algorithms for different numbers of vertices. Bellman-Ford shows faster growth for the dense graph used in this comparison.
+
+### Time and Space Complexity
+
+**Dijkstra's Algorithm**
+- Time (Binary Heap): O((V + E) log V)
+- Auxiliary Space: O(V + E)
+
+**Bellman-Ford Algorithm**
+- Time: O(V × E)
+- Auxiliary Space: O(V)
+
+**Note:** Dijkstra's algorithm does not support negative edge weights, whereas Bellman-Ford supports negative edge weights and can detect negative weight cycles.
+
+[Back to Index](#index)
+
+
+# Program 20: 0/1 Knapsack Solution
+
+### Aim
+
+To write a Python program to solve the 0/1 Knapsack problem using Dynamic Programming to maximize the total profit without exceeding the given capacity.
+
+### Program
+
+```python
+def knapsack(weights, profits, capacity):
+    n = len(weights)
+
+    # Create DP table
+    dp = [[0 for _ in range(capacity + 1)]
+          for _ in range(n + 1)]
+
+    # Build DP table
+    for i in range(1, n + 1):
+        for w in range(capacity + 1):
+
+            if weights[i - 1] <= w:
+                dp[i][w] = max(
+                    profits[i - 1] +
+                    dp[i - 1][w - weights[i - 1]],
+                    dp[i - 1][w]
+                )
+            else:
+                dp[i][w] = dp[i - 1][w]
+
+    # Find selected items
+    w = capacity
+    selected = []
+
+    for i in range(n, 0, -1):
+        if dp[i][w] != dp[i - 1][w]:
+            selected.append(i)
+            w -= weights[i - 1]
+
+    selected.reverse()
+
+    print("Selected Items:", selected)
+    print("Maximum Profit:", dp[n][capacity])
+
+
+if __name__ == "__main__":
+    weights = [10, 20, 30]
+    profits = [60, 100, 120]
+    capacity = 50
+
+    print("Weights:", weights)
+    print("Profits:", profits)
+    print("Capacity:", capacity)
+
+    knapsack(weights, profits, capacity)
+```
+
+### Sample Output
+
+```
+Weights: [10, 20, 30]
+Profits: [60, 100, 120]
+Capacity: 50
+Selected Items: [2, 3]
+Maximum Profit: 220
+```
+
+### Time and Space Complexity
+
+- Best Time: O(n × W)
+- Average Time: O(n × W)
+- Worst Time: O(n × W)
+- Auxiliary Space: O(n × W)
+
+Where:
+
+- n = Number of items
+- W = Knapsack capacity
+
+**Note:** In 0/1 Knapsack, each item can either be selected completely or not selected at all. An item cannot be divided into fractions.
+
+[Back to Index](#index)
+
+
+# Program 21: Fractional Knapsack Solution
+
+### Aim
+
+To write a Python program to solve the Fractional Knapsack problem using the Greedy Algorithm to maximize the total profit within the given capacity.
+
+### Program
+
+```python
+def fractional_knapsack(weights, profits, capacity):
+
+    n = len(weights)
+
+    # Calculate profit/weight ratio
+    items = []
+
+    for i in range(n):
+        ratio = profits[i] / weights[i]
+        items.append((ratio, weights[i], profits[i], i + 1))
+
+    # Sort items by descending ratio
+    items.sort(reverse=True)
+
+    total_profit = 0
+    total_weight = 0
+
+    print("\nSelected Items:")
+
+    for ratio, weight, profit, item_no in items:
+
+        if capacity >= weight:
+            # Take complete item
+            capacity -= weight
+            total_weight += weight
+            total_profit += profit
+
+            print("Item:", item_no,
+                  "Fraction: 1",
+                  "Profit:", profit)
+
+        else:
+            # Take fractional item
+            fraction = capacity / weight
+
+            total_profit += profit * fraction
+            total_weight += capacity
+
+            print("Item:", item_no,
+                  "Fraction:", round(fraction, 2),
+                  "Profit:", round(profit * fraction, 2))
+
+            capacity = 0
+            break
+
+    print("\nTotal Weight:", total_weight)
+    print("Maximum Profit:", round(total_profit, 2))
+
+
+# Main Program
+n = int(input("Enter number of items: "))
+
+weights = []
+profits = []
+
+for i in range(n):
+    weights.append(float(input("Enter weight: ")))
+    profits.append(float(input("Enter profit: ")))
+
+capacity = float(input("Enter knapsack capacity: "))
+
+fractional_knapsack(weights, profits, capacity)
+```
+
+### Sample Output
+
+```
+Enter number of items: 3
+Enter weight: 10
+Enter profit: 60
+Enter weight: 20
+Enter profit: 100
+Enter weight: 30
+Enter profit: 120
+Enter knapsack capacity: 50
+
+Selected Items:
+Item: 1 Fraction: 1 Profit: 60.0
+Item: 2 Fraction: 1 Profit: 100.0
+Item: 3 Fraction: 0.67 Profit: 80.0
+
+Total Weight: 50.0
+Maximum Profit: 240.0
+```
+
+### Time and Space Complexity
+
+- Best Time: O(n log n)
+- Average Time: O(n log n)
+- Worst Time: O(n log n)
+- Auxiliary Space: O(n)
+
+Where:
+
+- n = Number of items
+
+**Note:** In Fractional Knapsack, items can be divided into fractions. The greedy approach selects items in decreasing order of their profit-to-weight ratio.
+
+[Back to Index](#index)
+
