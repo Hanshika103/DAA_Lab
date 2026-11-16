@@ -53,6 +53,10 @@ Lakshmangarh, Rajasthan
 | 15 | Prim's Algorithm | [Program 15](#program-15-prims-algorithm) |
 | 16 | Kruskal's Algorithm | [Program 16](#program-16-kruskals-algorithm) |
 | 17 | Plot Complexity Curves | [Program 17](#program-17-plot-complexity-curves) |
+| 18 | Complexities Comparison Prim's and kruskal's Algorithms | [Program 18](#program-18-Comparison-of-Time-Complexities-of-Prim's-and-Kruskal's-Algorithms) |
+| 19 | Complexities Comparison Dijkstra's and BellmanFord Algorithms | [Program 19](#program-19-Comparison-of-Time-Complexities-of-Dijkstra's-and-BellmanFord-Algorithms) |
+| 20 | 0/1 Knapsack Solution | [Program 20](#program-20-0/1 Knapsack Solution) |
+| 21 | Fractional Knapsack Solution | [Program 21](#program-21-Fractional Knapsack Solution) |
 
 <div style="page-break-after: always;"></div>
 
